@@ -1,48 +1,89 @@
 <div align="center">
 
-<img src="images/icon.png" width="104" alt="Kino Saver simgesi">
+<img src="images/icon.png" width="112" alt="Kino Saver simgesi: duraklatma işaretli yer imi">
 
 # Kino Saver
 
-**Herhangi bir videoya kaldığınız yerden devam edin — tüm cihazlarınızda.**
+**Filmi yarıda mı bıraktınız? Kino Saver sizi tam o saniyeye geri götürür.**
 
-<!-- Mağaza onayından sonra rozeti şununla değiştirin:
-[![Chrome'a ekle](https://img.shields.io/badge/Chrome'a_ekle-Chrome_Web_Store-a6e3a1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/kncenmfijdeikdngfcockekllplhchio)
--->
-![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-yakında-f9e2af?style=for-the-badge&logo=googlechrome&logoColor=white)
+[![Chrome’a ekle](https://img.shields.io/badge/Chrome%E2%80%99a_ekle-Chrome_Web_Store-4ade80?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b120e)](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio)
 
 [English](README.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md)
 
 <br>
 
-<img src="images/screenshot-1-resume.png" width="820" alt="Oynatıcı üzerinde İzlemeye devam penceresi">
+<a href="https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio"><img src="images/demo.gif" width="800" alt="Kino Saver tanıtımı: video 47:12’de durur ve aynı saniyeden devam eder"></a>
 
 </div>
 
-## Özellikler
+## Neler yapar
 
-- 🎬 **Her sitede çalışır** — gömülü oynatıcılar dahil her HTML5 video oynatıcıyla.
-- 📺 **Sezonlar ve bölümler** — dizide nerede kaldığınızı hatırlar ve doğru bölüme kendisi geçer.
-- 🔄 **Cihazlar arası senkronizasyon** — Mac, iPhone veya iPad'de tek bir kişisel kodla devam edin. Hesap, e-posta veya şifre gerekmez.
-- 🧹 **Akıllı** — reklamları ve fragmanları atlar, bitirdiğiniz videolar için devam etmeyi önermez.
-- 📴 **İnternetsiz çalışır** — ilerleme her zaman önce cihazınıza kaydedilir.
-- 🌍 **Üç dil** — Türkçe, İngilizce ve Rusça.
+- 🎯 **Tam saniyeyi hatırlar.** İzlerken hiçbir şeye basmanız gerekmez.
+- ▶️ **Geri döndüğünüzde "İzlemeye devam edilsin mi?" diye sorar.** İsterseniz hemen devam eder.
+- 📺 **Sezonu ve bölümü bilir,** doğru bölüme kendisi geçer.
+- 🔎 **Son izlediklerinizi gösterir;** ilerleme çubuğu ve arama vardır.
+- 🔕 **İstediğiniz sitede** tek tıkla kapanır.
+- 🌍 **Sizin dilinizi konuşur:** Türkçe, İngilizce ve Rusça.
 
-## Nasıl kullanılır
+## 2.0 ile gelen yenilik: dizileriniz
 
-1. Kino Saver'ı Chrome Web Store'dan **yükleyin**.
-2. Videoyu her zamanki gibi **izleyin** — ilerleme otomatik kaydedilir.
-3. Aynı sayfaya **geri dönün** — Kino Saver "İzlemeye devam edilsin mi?" diye sorar. **Devam et**'e tıklayın.
+- Dizileriniz listeye kendiliğinden eklenir.
+- Hangi bölümleri bitirdiğinizi görürsünüz.
+- Tek düğme bölüme devam eder veya sonraki bölümü açar.
+- Diziyi İzliyorum, Planlanan, Bitti veya Bıraktım olarak işaretleyebilirsiniz.
 
-**Cihazları senkronize etmek için:** ilk cihazda Kino Saver simgesine tıklayın, kodu kopyalayın ve diğer cihazlarınızda Kino Saver'a girin.
+## Ekran görüntüleri
+
+<div align="center">
+<img src="images/screenshot-1-resume.png" width="410" alt="Video üzerinde İzlemeye devam penceresi">
+<img src="images/screenshot-2-series.png" width="410" alt="Bölümleriyle dizi listesi">
+<br>
+<img src="images/screenshot-3-devices.png" width="410" alt="Kodla cihaz bağlama">
+<img src="images/screenshot-4-history.png" width="410" alt="Açık ve koyu temada geçmiş">
+</div>
+
+## Nasıl başlanır
+
+1. Chrome Web Store'dan **[Kino Saver'ı yükleyin](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio)**.
+2. Videoyu her zamanki gibi **izleyin**.
+3. Daha sonra aynı sayfaya **geri dönün** ve **Devam et**'e tıklayın.
+
+### Başka bir cihazda izlemek
+
+1. İlk cihazda Kino Saver → **Cihazlar** → **Cihaz bağla** bölümünü açın. 6 haneli bir kod görürsünüz.
+2. İkinci cihazda **Cihazlar** → **Kodum var** bölümünü açın ve kodu girin.
+
+Artık iki cihazın geçmişi ortaktır. Dizi listesi her cihazda ayrıdır.
+
+## Tarayıcılar
+
+| Tarayıcı | Durum |
+|---|---|
+| Google Chrome (macOS, Windows, Linux) | ✅ Destekleniyor |
+| Orion (macOS, iPhone, iPad) | 🧪 Test ediliyor |
 
 ## Gizlilik
 
-Kino Saver yalnızca izleme konumunu, sezon/bölümü, sayfa başlığını ve güncelleme zamanını saklar. Sayfa adresi yalnızca tek yönlü bir özet (hash) olarak senkronize edilir. Veriler satılmaz ve paylaşılmaz. Ayrıntılar: [Gizlilik Politikası](PRIVACY.md) (İngilizce).
+- Hesap, e-posta, reklam ve takip yok.
+- Her video için sayfanın başlığı ve adresi, durduğunuz an, video süresi, sezon ve bölüm kaydedilir.
+- Kino Saver penceresini ilk kez açtıktan sonra geçmişiniz, cihazlarınız arasında paylaşılabilmesi için rastgele bir kodla senkronizasyon sunucusunda da saklanır.
+- Geçmiş, son izlemeden 10 gün sonra silinir. Dizileriniz siz silene kadar tarayıcınızda kalır.
+
+Ayrıntılar: [Gizlilik Politikası](PRIVACY.md) (İngilizce).
+
+## Sorular
+
+**Ücretsiz mi?** Evet.
+
+**Her sitede çalışır mı?** Video oynatıcısı olan çoğu sitede çalışır. Bazı sıra dışı oynatıcılar desteklenmeyebilir.
+
+**Neden YouTube'da çalışmıyor?** YouTube kaldığınız yeri zaten hatırlıyor.
+
+**Verilerimi nasıl silerim?** Kino Saver penceresinde tek tek videoları silin veya tüm geçmişi temizleyin. Uzantıyı kaldırırsanız tarayıcıda kayıtlı her şey silinir.
 
 ## Geri bildirim
 
-- ⭐ Beğendiniz mi? **Chrome Web Store'da puan verin ve yorum bırakın** — çok yardımcı olur.
+- ⭐ Beğendiniz mi? Chrome Web Store'da [yorum bırakın](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio/reviews).
 - 🐞 Hata mı buldunuz ya da bir fikriniz mi var? Bir [issue](../../issues) açın.
 
 ---

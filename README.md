@@ -1,59 +1,61 @@
 <div align="center">
 
-<img src="images/icon.png" width="104" alt="Kino Saver icon">
+<img src="images/icon.png" width="112" alt="Kino Saver icon: a bookmark with a pause sign">
 
 # Kino Saver
 
-**Resume any video where you left off — on any of your devices.**
+**Stopped a film halfway? Kino Saver takes you back to the exact second.**
 
-<!-- After the store approval, replace this badge with:
-[![Add to Chrome](https://img.shields.io/badge/Add_to_Chrome-Chrome_Web_Store-a6e3a1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/kncenmfijdeikdngfcockekllplhchio)
--->
-![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-coming_soon-f9e2af?style=for-the-badge&logo=googlechrome&logoColor=white)
-
-![Manifest V3](https://img.shields.io/badge/Manifest-V3-89b4fa?style=flat-square)
-![Languages](https://img.shields.io/badge/UI-English_·_Русский_·_Türkçe-cba6f7?style=flat-square)
-![Free](https://img.shields.io/badge/price-free-a6e3a1?style=flat-square)
+[![Add to Chrome](https://img.shields.io/badge/Add_to_Chrome-Chrome_Web_Store-4ade80?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0b120e)](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio)
 
 [English](README.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md)
 
 <br>
 
-<img src="images/screenshot-1-resume.png" width="820" alt="Continue watching prompt over a video player">
+<a href="https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio"><img src="images/demo.gif" width="800" alt="Kino Saver demo: a video stops at 47:12 and continues from the same second"></a>
 
 </div>
 
-## Why Kino Saver
+## What it does
 
-You stop a film halfway, close the laptop and come back two days later — on a different device. Kino Saver remembers the exact second, the season and the episode, and offers to continue right there.
+- 🎯 **Remembers the exact second.** You don't need to press anything while you watch.
+- ▶️ **Asks "Continue watching?"** when you come back. You can also make it continue right away.
+- 📺 **Knows the season and episode** and switches to the right one.
+- 🔎 **Shows what you watched recently**, with progress bars and search.
+- 🔕 **Turns off on any site** in one click.
+- 🌍 **Speaks your language:** English, Russian and Turkish.
 
-## Features
+## New in 2.0: your series
 
-- 🎬 **Works on any website** with an HTML5 video player, including players embedded in other sites.
-- 📺 **Seasons and episodes** — remembers where you are in a series and switches to the right episode for you.
-- 🔄 **Sync between devices** — continue on your Mac, iPhone or iPad with one private sync code. No account, no email, no password.
-- 🧹 **Smart** — skips ads and trailers and does not offer to resume videos you have finished.
-- 📴 **Works offline** — progress is always saved on your device first.
-- 🌍 **Three languages** — English, Russian and Turkish.
+- Your series appear in a list by themselves.
+- You can see which episodes you have finished.
+- One button continues the episode or opens the next one.
+- You can mark a series as Watching, Planned, Finished or Dropped.
 
 ## Screenshots
 
 <div align="center">
-<img src="images/screenshot-2-sync.png" width="410" alt="Sync between devices">
-<img src="images/screenshot-3-episodes.png" width="410" alt="Automatic episode switching">
+<img src="images/screenshot-1-resume.png" width="410" alt="Continue watching window over a video">
+<img src="images/screenshot-2-series.png" width="410" alt="List of series with episodes">
 <br>
-<img src="images/screenshot-4-languages.png" width="820" alt="Interface in three languages">
+<img src="images/screenshot-3-devices.png" width="410" alt="Connecting a device with a code">
+<img src="images/screenshot-4-history.png" width="410" alt="History in light and dark theme">
 </div>
 
-## How to use
+## How to start
 
-1. **Install** Kino Saver from the Chrome Web Store.
-2. **Watch** a video as usual — progress is saved automatically.
-3. **Come back** to the same page — Kino Saver asks *"Continue watching?"*. Click **Resume**.
+1. **[Install Kino Saver](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio)** from the Chrome Web Store.
+2. **Watch** a video as usual.
+3. **Come back** to the same page later and click **Resume**.
 
-**To sync your devices:** click the Kino Saver icon on your first device, copy the sync code and enter it in Kino Saver on your other devices.
+### Watch on another device
 
-## Supported browsers
+1. On the first device, open Kino Saver → **Devices** → **Connect a device**. You will see a 6-digit code.
+2. On the second device, open **Devices** → **I have a code** and type the code.
+
+Both devices now share your history. The series list stays separate on each device.
+
+## Browsers
 
 | Browser | Status |
 |---|---|
@@ -62,21 +64,26 @@ You stop a film halfway, close the laptop and come back two days later — on a 
 
 ## Privacy
 
-Kino Saver stores only the playback position, season/episode, page title and update time. The page address is synced only as a one-way hash. Data is never sold or shared. Read the full [Privacy Policy](PRIVACY.md).
+- No account, no email, no ads, no tracking.
+- For each video it saves the page title and address, the time you stopped, the video length, and the season and episode.
+- After you first open the Kino Saver window, your history is also kept on the sync server under a random code, so your devices can share it.
+- Your history is deleted 10 days after you last watched. Your series stay in your browser until you remove them.
 
-## FAQ
+Read the full [Privacy Policy](PRIVACY.md).
+
+## Questions
 
 **Is it free?** Yes.
 
-**Does it work on every website?** It works on any site with a standard HTML5 video player. Some players built with custom technology may not be supported.
+**Does it work on every site?** It works on most sites with a video player. Some unusual players may not be supported.
 
-**Do I need an account?** No. Devices are linked with a randomly generated sync code.
+**Why not on YouTube?** YouTube already remembers your place.
 
-**How do I delete my data?** Removing the extension deletes all local data. To stop syncing, create a new sync code in the extension window.
+**How do I delete my data?** Remove single videos or clear the whole history in the Kino Saver window. Removing the extension deletes everything saved in your browser.
 
 ## Feedback
 
-- ⭐ Liked it? **Rate Kino Saver and leave a review in the Chrome Web Store** — it helps a lot.
+- ⭐ Do you like it? [Leave a review](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio/reviews) in the Chrome Web Store.
 - 🐞 Found a bug or have an idea? Open an [issue](../../issues).
 
 ---
