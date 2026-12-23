@@ -55,6 +55,18 @@
 
 Both devices now share your history. The series list stays separate on each device.
 
+### iPhone and iPad (Orion)
+
+Chrome on iPhone does not support extensions, so you need the free [Orion](https://apps.apple.com/app/id1484498200) browser (iOS 15 or later).
+
+1. Install **Orion** from the App Store.
+2. In Orion, tap **•••** → **Settings**, find the **Extensions** group and turn on Chrome extensions.
+3. Open the [Kino Saver page](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio) in Orion and install it. You can also tap **•••** → **Extensions** → **+**.
+4. Open Kino Saver from the Orion extensions menu, then **Devices** → **I have a code**, and type the 6 digits from your computer.
+5. Watch films **in Orion**. Kino Saver does not work in Safari or in the apps of video services.
+
+On iPad the **•••** button is at the top right. Extensions in Orion for iPhone and iPad are [still in beta](https://help.kagi.com/orion/browser-extensions/ios-ipados-extensions.html), so some sites may not work.
+
 ## Browsers
 
 | Browser | Status |

@@ -55,6 +55,18 @@
 
 Теперь у обоих устройств общая история. Список сериалов на каждом устройстве свой.
 
+### iPhone и iPad (Orion)
+
+Chrome на iPhone не поддерживает расширения, поэтому нужен бесплатный браузер [Orion](https://apps.apple.com/app/id1484498200) (iOS 15 или новее).
+
+1. Установите **Orion** из App Store.
+2. В Orion нажмите **•••** → **Settings**, найдите раздел **Extensions** и включите расширения Chrome.
+3. Откройте в Orion [страницу Kino Saver](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio) и установите его. Другой путь: **•••** → **Extensions** → **+**.
+4. Откройте Kino Saver в меню расширений Orion, затем **Устройства** → **У меня есть код** и введите 6 цифр с компьютера.
+5. Смотрите фильмы **в Orion**. В Safari и в приложениях видеосервисов Kino Saver не работает.
+
+На iPad кнопка **•••** находится справа вверху. Расширения в Orion для iPhone и iPad [пока в бета-версии](https://help.kagi.com/orion/browser-extensions/ios-ipados-extensions.html), поэтому на некоторых сайтах могут не работать.
+
 ## Браузеры
 
 | Браузер | Статус |

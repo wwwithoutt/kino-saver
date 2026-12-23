@@ -55,6 +55,18 @@
 
 Artık iki cihazın geçmişi ortaktır. Dizi listesi her cihazda ayrıdır.
 
+### iPhone ve iPad (Orion)
+
+iPhone'daki Chrome uzantıları desteklemez; bu yüzden ücretsiz [Orion](https://apps.apple.com/app/id1484498200) tarayıcısı gerekir (iOS 15 veya üstü).
+
+1. App Store'dan **Orion**'u yükleyin.
+2. Orion'da **•••** → **Settings** yolunu açın, **Extensions** bölümünü bulun ve Chrome uzantılarını etkinleştirin.
+3. Orion'da [Kino Saver sayfasını](https://chromewebstore.google.com/detail/kino-saver/kncenmfijdeikdngfcockekllplhchio) açıp uzantıyı yükleyin. Diğer yol: **•••** → **Extensions** → **+**.
+4. Orion'un uzantılar menüsünden Kino Saver'ı açın, **Cihazlar** → **Kodum var** bölümüne bilgisayarınızdaki 6 haneli kodu girin.
+5. Filmleri **Orion'da** izleyin. Kino Saver, Safari'de ve video servislerinin uygulamalarında çalışmaz.
+
+iPad'de **•••** düğmesi sağ üsttedir. iPhone ve iPad için Orion'da uzantılar [hâlâ beta aşamasındadır](https://help.kagi.com/orion/browser-extensions/ios-ipados-extensions.html); bazı sitelerde çalışmayabilir.
+
 ## Tarayıcılar
 
 | Tarayıcı | Durum |
